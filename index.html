@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mr. FADE GAMING Official</title>
+  <meta name="description" content="Mr. FADE GAMING Official — Live. Play. Dominate." />
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Replace with your favicon if you have one -->
+  <meta name="theme-color" content="#0b0f1a">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Mr. FADE<span class="accent"> GAMING</span></h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#streams">Streams</a>
+        <a href="#videos">Videos</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h2>Mr. FADE GAMING Official</h2>
+          <p class="tagline">Live. Play. Dominate.</p>
+          <p>Welcome to the official site of Mr. FADE — streams, videos, highlights and merch.</p>
+          <p class="cta-row">
+            <a class="btn" href="#streams">Watch Live</a>
+            <a class="btn btn-outline" href="#videos">Latest Videos</a>
+          </p>
+        </div>
+        <div class="hero-media">
+          <!-- Replace with your Twitch embed or featured video -->
+          <div class="video-placeholder">Featured stream / video</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="streams" class="section container">
+      <h3>Live Streams</h3>
+      <p>Catch live streams on Twitch — schedule below.</p>
+      <!-- Example Twitch embed (replace CHANNEL_NAME and parent domain) -->
+      <div class="embed">
+        <iframe
+          src="https://player.twitch.tv/?channel=CHANNEL_NAME&parent=github.io"
+          frameborder="0"
+          allowfullscreen="true"
+          scrolling="no"
+          height="360"
+          width="640">
+        </iframe>
+      </div>
+      <div class="schedule">
+        <h4>Schedule</h4>
+        <ul>
+          <li>Mon, Wed, Fri — 7pm GMT</li>
+          <li>Weekend — special sessions</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="videos" class="section container">
+      <h3>Latest Videos</h3>
+      <div class="cards">
+        <!-- Replace with YouTube embeds or thumbnails -->
+        <div class="card">
+          <div class="thumb">YT #1</div>
+          <h4>Clip / Highlight #1</h4>
+        </div>
+        <div class="card">
+          <div class="thumb">YT #2</div>
+          <h4>Clip / Highlight #2</h4>
+        </div>
+        <div class="card">
+          <div class="thumb">YT #3</div>
+          <h4>Clip / Highlight #3</h4>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <h3>About Mr. FADE</h3>
+      <p>Short bio: competitive gamer, streamer, and community builder. Replace this with your personal bio, achievements, links to socials, and sponsorship info.</p>
+    </section>
+
+    <section id="contact" class="section container">
+      <h3>Contact</h3>
+      <p>Business inquiries: <a href="mailto:youremail@example.com">youremail@example.com</a></p>
+      <div class="socials">
+        <a href="#" target="_blank">Twitch</a> · <a href="#" target="_blank">YouTube</a> · <a href="#" target="_blank">X (Twitter)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Mr. FADE GAMING Official</p>
+    </div>
+  </footer>
+
+  <script>
+    // Simple dynamic year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
